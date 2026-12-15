@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "regular triangulations",
+      "id": "regular",
+      "lean_fragment": "{d : ℕ} (P : Set (FlipPt d)) (T : FlipComplex d) : Prop :=\n  flipMesh P T ∧\n    ∃ h : FlipPt d → ℝ, ∀ S : Set (FlipPt d),\n      S ∈ T ↔ S ⊆ P ∧\n        ∃ f : FlipPt d →ₗ[ℝ] ℝ, ∃ b : ℝ,\n          (∀ p ∈ S, h p = f p + b) ∧ (∀ p ∈ P \\ S, f p + b < h p)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "in any dimension",
+      "id": "dimension",
+      "lean_fragment": "∀ (d : ℕ) (P : Set (FlipPt d)), P.Finite → P.Nonempty →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "neither remove\nnor add vertices",
+      "id": "vertices",
+      "lean_fragment": "(∀ p ∈ P, {p} ∈ T)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "connects by flips",
+      "id": "connected",
+      "lean_fragment": "∀ T U, flipRegular P T → flipRegular P U → flipPath P (flipRegular P) T U",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
+  "reading": {
+    "en": {
+      "contribution": "Keeping every point present at every step strengthens the usual path statement for regular triangulations.",
+      "credit": "The Open Problems Project cites Lionel Pournin and Thomas Liebling for the fixed vertex conclusion, building on work by Gelfand, Kapranov and Zelevinsky.",
+      "motivation": "A mesh algorithm can change a regular triangulation while preserving all sampling sites.",
+      "statement": "For every dimension $d$ and every finite nonempty point set in $\\mathbb{R}^d$, any two regular triangulations using exactly that set of vertices can be joined by flips through regular triangulations with precisely the same vertices.",
+      "title": "Connectivity of regular triangulations on a fixed vertex set"
+    },
+    "zh": {
+      "contribution": "每一步都要求保留所有顶点，这加强了正则剖分的一般连通性。",
+      "credit": "开放问题项目引用 Lionel Pournin 和 Thomas Liebling 在 Gelfand、Kapranov 和 Zelevinsky 的工作基础上取得的固定顶点结果。",
+      "motivation": "网格算法可以在调整正则剖分时保留全部采样点。",
+      "statement": "对任意维数 $d$ 和 $\\mathbb{R}^d$ 中任意非空有限点集，任意两个顶点集恰为该点集的正则三角剖分之间，都有一条翻转路径，沿途每个剖分均正则且顶点集保持不变。",
+      "title": "固定顶点集的正则三角剖分的连通性"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-151310-C08D-RegularTriangulationsWithFixedVerticesAreConnected",
+  "review_scope": {
+    "boundary_cases": "The empty face can be supported strictly below all points. Zero moves suffice for equal triangulations. Moves inserting or removing a vertex cannot end in an allowed node.",
+    "correspondence": {
+      "conclusion": "A finite sequence exists for each pair. The height witness may change along the sequence.",
+      "correspondence": "The two parts of a minimal affine dependence specify opposite local triangulations. Requiring identical links allows replacements on lower dimensional circuits. The walk predicate applies regularity and the same point set at every index through the last one.",
+      "definitions": "A single height function witnesses a triangulation. For each face an affine function coincides with those heights precisely on its vertices and is strictly below elsewhere. This gives all projected lower faces, including subfaces.",
+      "hypotheses": "The domain may have smaller affine dimension. Linear forms on the affine hull extend to affine functions on the ambient space. All nodes contain every input singleton and no outside vertex.",
+      "reviewer": "site-review-Do-h5rs4kcpwrqkneqtTddcFbPT2xwd6FBX5s_h6rAU",
+      "scope": "The comparison with the earlier unrestricted flip graph explains why the vertex restriction is essential. The point does not ask for a path preserving every common face.",
+      "source_statement": "For every dimension $d$ and every finite nonempty point set in $\\mathbb{R}^d$, any two regular triangulations using exactly that set of vertices can be joined by flips through regular triangulations with precisely the same vertices."
+    },
+    "dependencies": "Mathlib convex hull and real affine geometry. Pournin and Liebling prove the common vertex result in Corollary 9.",
+    "domains": "Finite nonempty configurations in any finite dimensional real coordinate space. Only full regular meshes are nodes.",
+    "nonvacuity": "A singleton admits the one vertex triangulation. On the square either diagonal is regular by lowering its two endpoints relative to the other two.",
+    "preparer": "site-publication-1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
+    "reviewer": "site-review-Do-h5rs4kcpwrqkneqtTddcFbPT2xwd6FBX5s_h6rAU",
+    "source_sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0",
+    "target_digest": "a3c16be67878d726fbf260ba5b2c054a670d089861be78da46d7871853c096ca"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lionel Pournin",
+      "Thomas M. Liebling"
+    ],
+    "locator": "Problem 28, Partial and Related Results, regular triangulations on fixed vertices",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project cites Lionel Pournin and Thomas Liebling for the fixed vertex conclusion, building on work by Gelfand, Kapranov and Zelevinsky.",
+    "revision": "1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
+    "sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0"
+  },
+  "source_digest": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0",
+  "sources": {
+    "README.md": {
+      "sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.LinearAlgebra.AffineSpace.Independent\nimport Mathlib.Data.Set.Card\n\nabbrev FlipPt (d : ℕ) := Fin d → ℝ\nabbrev FlipComplex (d : ℕ) := Set (Set (FlipPt d))\n\ndef flipIndep {d : ℕ} (S : Set (FlipPt d)) : Prop :=\n  AffineIndependent ℝ (fun p : S => (p : FlipPt d))\n\ndef flipMesh {d : ℕ} (P : Set (FlipPt d)) (T : FlipComplex d) : Prop :=\n  (∀ S ∈ T, S ⊆ P ∧ flipIndep S) ∧\n  (∀ S ∈ T, ∀ R ⊆ S, R ∈ T) ∧\n  (∀ p ∈ P, {p} ∈ T) ∧\n  (∀ x ∈ convexHull ℝ P, ∃ S ∈ T, x ∈ convexHull ℝ S) ∧\n  (∀ S ∈ T, ∀ R ∈ T, convexHull ℝ S ∩ convexHull ℝ R = convexHull ℝ (S ∩ R))\n\ndef flipLink {d : ℕ} (T : FlipComplex d) (S : Set (FlipPt d)) : FlipComplex d :=\n  {R | Disjoint R S ∧ R ∪ S ∈ T}\n\ndef flipPart {d : ℕ} (Z A : Set (FlipPt d)) (L : FlipComplex d) : FlipComplex d :=\n  {F | ∃ S ⊆ Z, ¬ A ⊆ S ∧ ∃ R ∈ L, F = S ∪ R}\n\ndef flipStep {d : ℕ} (P : Set (FlipPt d)) (T U : FlipComplex d) : Prop :=\n  ∃ A B : Set (FlipPt d), ∃ L : FlipComplex d,\n    A.Nonempty ∧ B.Nonempty ∧ Disjoint A B ∧ A ∪ B ⊆ P ∧\n    (convexHull ℝ A ∩ convexHull ℝ B).Nonempty ∧\n    (∀ z ∈ A ∪ B, flipIndep ((A ∪ B) \\ {z})) ∧\n    (∀ z ∈ A, (A ∪ B) \\ {z} ∈ T ∧ flipLink T ((A ∪ B) \\ {z}) = L) ∧\n    U = (T \\ flipPart (A ∪ B) A L) ∪ flipPart (A ∪ B) B L\n\ndef flipPath {d : ℕ} (P : Set (FlipPt d)) (ok : FlipComplex d → Prop)\n    (T U : FlipComplex d) : Prop :=\n  ∃ (m : ℕ) (F : ℕ → FlipComplex d), F 0 = T ∧ F m = U ∧\n    (∀ i ≤ m, ok (F i)) ∧\n    (∀ i < m, flipStep P (F i) (F (i+1)) ∨ flipStep P (F (i+1)) (F i))\n\n\ndef flipRegular {d : ℕ} (P : Set (FlipPt d)) (T : FlipComplex d) : Prop :=\n  flipMesh P T ∧\n    ∃ h : FlipPt d → ℝ, ∀ S : Set (FlipPt d),\n      S ∈ T ↔ S ⊆ P ∧\n        ∃ f : FlipPt d →ₗ[ℝ] ℝ, ∃ b : ℝ,\n          (∀ p ∈ S, h p = f p + b) ∧ (∀ p ∈ P \\ S, f p + b < h p)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (d : ℕ) (P : Set (FlipPt d)), P.Finite → P.Nonempty →\n    ∀ T U, flipRegular P T → flipRegular P U → flipPath P (flipRegular P) T U\n",
+    "state": "preparing",
+    "target_digest": "a3c16be67878d726fbf260ba5b2c054a670d089861be78da46d7871853c096ca"
+  },
+  "target_id": "proposition"
+}
