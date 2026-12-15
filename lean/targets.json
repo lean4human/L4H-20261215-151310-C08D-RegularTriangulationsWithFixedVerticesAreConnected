@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-151310-C08D-RegularTriangulationsWithFixedVerticesAreConnected",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a3c16be67878d726fbf260ba5b2c054a670d089861be78da46d7871853c096ca",
+      "source": {
+        "revision": "1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
+        "path": "README.md",
+        "sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0",
+        "authors": [
+          "Lionel Pournin",
+          "Thomas M. Liebling"
+        ],
+        "locator": "Problem 28, Partial and Related Results, regular triangulations on fixed vertices",
+        "prior_credit": "The Open Problems Project cites Lionel Pournin and Thomas Liebling for the fixed vertex conclusion, building on work by Gelfand, Kapranov and Zelevinsky."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every dimension $d$ and every finite nonempty point set in $\\mathbb{R}^d$, any two regular triangulations using exactly that set of vertices can be joined by flips through regular triangulations with precisely the same vertices.",
+          "title": "Connectivity of regular triangulations on a fixed vertex set",
+          "value": "Keeping every point present at every step strengthens the usual path statement for regular triangulations."
+        },
+        "zh": {
+          "statement": "对任意维数 $d$ 和 $\\mathbb{R}^d$ 中任意非空有限点集，任意两个顶点集恰为该点集的正则三角剖分之间，都有一条翻转路径，沿途每个剖分均正则且顶点集保持不变。",
+          "title": "固定顶点集的正则三角剖分的连通性",
+          "value": "每一步都要求保留所有顶点，这加强了正则剖分的一般连通性。"
+        }
+      }
+    }
+  }
 }
