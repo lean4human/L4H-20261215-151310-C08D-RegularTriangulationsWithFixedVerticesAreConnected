@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A singleton configuration has a unique mesh and admits a zero-length path. Inputs contained in a proper affine subspace use their intrinsic dimension in the lifting model.",
+      "clause": "regular",
+      "conclusion": "A finite path through regular triangulations uses circuit replacements with common links and retains the complete vertex set at each step.",
+      "definitions": "The lower faces of a lifting are characterized by affine support from below, with equality on the face and strict inequality at all excluded points.",
+      "dependencies": "Affine functionals express the lift support. Minimal affine dependence and common links give the local flip relation in any dimension.",
+      "hypotheses": "Both endpoints are full geometric meshes with regular lifts. Every intermediate regular mesh likewise includes all input vertices.",
+      "nonvacuity": "A simplex on its vertices is a regular mesh. A convex quadrilateral admits two regular triangulations on all four points.",
+      "quantifiers": "Every natural ambient dimension and finite nonempty input is covered, together with every pair of regular triangulations using the full vertex set.",
+      "scope_and_credit": "Pournin and Liebling supply the fixed-vertex regular connectivity claim. Khoury's Lemma Three gives the three-dimensional specialization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singleton configuration has a unique mesh and admits a zero-length path. Inputs contained in a proper affine subspace use their intrinsic dimension in the lifting model.",
+      "clause": "dimension",
+      "conclusion": "A finite path through regular triangulations uses circuit replacements with common links and retains the complete vertex set at each step.",
+      "definitions": "The lower faces of a lifting are characterized by affine support from below, with equality on the face and strict inequality at all excluded points.",
+      "dependencies": "Affine functionals express the lift support. Minimal affine dependence and common links give the local flip relation in any dimension.",
+      "hypotheses": "Both endpoints are full geometric meshes with regular lifts. Every intermediate regular mesh likewise includes all input vertices.",
+      "nonvacuity": "A simplex on its vertices is a regular mesh. A convex quadrilateral admits two regular triangulations on all four points.",
+      "quantifiers": "Every natural ambient dimension and finite nonempty input is covered, together with every pair of regular triangulations using the full vertex set.",
+      "scope_and_credit": "Pournin and Liebling supply the fixed-vertex regular connectivity claim. Khoury's Lemma Three gives the three-dimensional specialization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singleton configuration has a unique mesh and admits a zero-length path. Inputs contained in a proper affine subspace use their intrinsic dimension in the lifting model.",
+      "clause": "vertices",
+      "conclusion": "A finite path through regular triangulations uses circuit replacements with common links and retains the complete vertex set at each step.",
+      "definitions": "The lower faces of a lifting are characterized by affine support from below, with equality on the face and strict inequality at all excluded points.",
+      "dependencies": "Affine functionals express the lift support. Minimal affine dependence and common links give the local flip relation in any dimension.",
+      "hypotheses": "Both endpoints are full geometric meshes with regular lifts. Every intermediate regular mesh likewise includes all input vertices.",
+      "nonvacuity": "A simplex on its vertices is a regular mesh. A convex quadrilateral admits two regular triangulations on all four points.",
+      "quantifiers": "Every natural ambient dimension and finite nonempty input is covered, together with every pair of regular triangulations using the full vertex set.",
+      "scope_and_credit": "Pournin and Liebling supply the fixed-vertex regular connectivity claim. Khoury's Lemma Three gives the three-dimensional specialization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singleton configuration has a unique mesh and admits a zero-length path. Inputs contained in a proper affine subspace use their intrinsic dimension in the lifting model.",
+      "clause": "connected",
+      "conclusion": "A finite path through regular triangulations uses circuit replacements with common links and retains the complete vertex set at each step.",
+      "definitions": "The lower faces of a lifting are characterized by affine support from below, with equality on the face and strict inequality at all excluded points.",
+      "dependencies": "Affine functionals express the lift support. Minimal affine dependence and common links give the local flip relation in any dimension.",
+      "hypotheses": "Both endpoints are full geometric meshes with regular lifts. Every intermediate regular mesh likewise includes all input vertices.",
+      "nonvacuity": "A simplex on its vertices is a regular mesh. A convex quadrilateral admits two regular triangulations on all four points.",
+      "quantifiers": "Every natural ambient dimension and finite nonempty input is covered, together with every pair of regular triangulations using the full vertex set.",
+      "scope_and_credit": "Pournin and Liebling supply the fixed-vertex regular connectivity claim. Khoury's Lemma Three gives the three-dimensional specialization.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9260f198ecded4e7c8e630828b02b730f2c79beeb4732786f02caad44ad02405",
+  "repository": "lean4human/L4H-20261215-151310-C08D-RegularTriangulationsWithFixedVerticesAreConnected",
+  "reviewer_operation": "site-review-Do-h5rs4kcpwrqkneqtTddcFbPT2xwd6FBX5s_h6rAU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The regular-triangulation row retains both restrictions in the cited theorem. The starting, intermediate and ending meshes admit regular lifts, and all use exactly the original set of vertices. Circuit moves with common links allow arbitrary dimension. The earlier result allowing vertex insertion and removal is background for the fixed-vertex improvement.",
+  "source_digest": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0",
+  "target_id": "proposition"
+}
