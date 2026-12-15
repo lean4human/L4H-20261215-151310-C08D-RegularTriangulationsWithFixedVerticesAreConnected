@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a3c16be67878d726fbf260ba5b2c054a670d089861be78da46d7871853c096ca",
-      "source": {
-        "revision": "1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
-        "path": "README.md",
-        "sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0",
-        "authors": [
-          "Lionel Pournin",
-          "Thomas M. Liebling"
-        ],
-        "locator": "Problem 28, Partial and Related Results, regular triangulations on fixed vertices",
-        "prior_credit": "The Open Problems Project cites Lionel Pournin and Thomas Liebling for the fixed vertex conclusion, building on work by Gelfand, Kapranov and Zelevinsky."
-      },
       "reading": {
         "en": {
           "statement": "For every dimension $d$ and every finite nonempty point set in $\\mathbb{R}^d$, any two regular triangulations using exactly that set of vertices can be joined by flips through regular triangulations with precisely the same vertices.",
@@ -36,7 +23,44 @@
           "title": "固定顶点集的正则三角剖分的连通性",
           "value": "每一步都要求保留所有顶点，这加强了正则剖分的一般连通性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty face can be supported strictly below all points. Zero moves suffice for equal triangulations. Moves inserting or removing a vertex cannot end in an allowed node.",
+        "correspondence": {
+          "conclusion": "A finite sequence exists for each pair. The height witness may change along the sequence.",
+          "correspondence": "The two parts of a minimal affine dependence specify opposite local triangulations. Requiring identical links allows replacements on lower dimensional circuits. The walk predicate applies regularity and the same point set at every index through the last one.",
+          "definitions": "A single height function witnesses a triangulation. For each face an affine function coincides with those heights precisely on its vertices and is strictly below elsewhere. This gives all projected lower faces, including subfaces.",
+          "hypotheses": "The domain may have smaller affine dimension. Linear forms on the affine hull extend to affine functions on the ambient space. All nodes contain every input singleton and no outside vertex.",
+          "reviewer": "site-review-Do-h5rs4kcpwrqkneqtTddcFbPT2xwd6FBX5s_h6rAU",
+          "scope": "The comparison with the earlier unrestricted flip graph explains why the vertex restriction is essential. The point does not ask for a path preserving every common face.",
+          "source_statement": "For every dimension $d$ and every finite nonempty point set in $\\mathbb{R}^d$, any two regular triangulations using exactly that set of vertices can be joined by flips through regular triangulations with precisely the same vertices."
+        },
+        "dependencies": "Mathlib convex hull and real affine geometry. Pournin and Liebling prove the common vertex result in Corollary 9.",
+        "domains": "Finite nonempty configurations in any finite dimensional real coordinate space. Only full regular meshes are nodes.",
+        "evidence": {
+          "audit_sha256": "72ce5446db57e5dd0dae32d52f6448913ef516eead106042b194f6c45565b37f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9260f198ecded4e7c8e630828b02b730f2c79beeb4732786f02caad44ad02405"
+        },
+        "nonvacuity": "A singleton admits the one vertex triangulation. On the square either diagonal is regular by lowering its two endpoints relative to the other two.",
+        "preparer": "site-publication-1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
+        "reviewer": "site-review-Do-h5rs4kcpwrqkneqtTddcFbPT2xwd6FBX5s_h6rAU",
+        "source_sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0",
+        "target_digest": "a3c16be67878d726fbf260ba5b2c054a670d089861be78da46d7871853c096ca"
+      },
+      "source": {
+        "authors": [
+          "Lionel Pournin",
+          "Thomas M. Liebling"
+        ],
+        "locator": "Problem 28, Partial and Related Results, regular triangulations on fixed vertices",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project cites Lionel Pournin and Thomas Liebling for the fixed vertex conclusion, building on work by Gelfand, Kapranov and Zelevinsky.",
+        "revision": "1c0ab8aac30be7d383bc7ecf2516a01e9d1abf19",
+        "sha256": "adda77117457389659379692c84fda99049843d0b40bf2e18021065b9e3420d0"
+      },
+      "state": "ready",
+      "target_digest": "a3c16be67878d726fbf260ba5b2c054a670d089861be78da46d7871853c096ca"
     }
   }
 }
